@@ -1,2 +1,4 @@
 # hackjam
 BullsBuddy — Lost &amp; Found Made Easy
+
+CODE TO THE FIRST EVER HACKATHON I ATTENTED, NEED TO UPLOAD THE REST OF THE CODE
